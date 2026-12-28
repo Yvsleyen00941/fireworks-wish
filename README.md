@@ -13,6 +13,7 @@ For a birthday they get a cake first, with candles to blow out: [yorben.me/birth
 - **No dependencies, no build step.** Plain JavaScript and Canvas 2D, about 25 KB compressed. Open `index.html` and it works.
 - **No server.** The names and the message live in the link, after the `#`, so they are never sent to or stored on a server.
 - **A countdown to midnight** for a TV or projector, on your own clock. The last ten seconds are written in fireworks. The full-screen page that also lights up every country, with a see-through version for OBS, has its own repository: [New Year Countdown](https://github.com/Yvsleyen00941/new-year-countdown).
+- **Or as a video.** [yorben.me/new-year/video](https://yorben.me/new-year/video/) turns your words into an upright mp4 for a WhatsApp status or a story. It is drawn and encoded in the browser with WebCodecs, about 12 seconds with sound, and nothing is uploaded.
 - **15 languages.** The page follows the language of the browser. `?lang=ja` forces one.
 - **Not only for New Year.** Write anything, like `Happy birthday`.
 

@@ -14,6 +14,7 @@
 
 - **没有依赖，不用构建。** 纯 JavaScript + Canvas 2D，压缩后约 25 KB，双击 `index.html` 就能运行。
 - **不需要服务器。** 名字和祝福都在链接 `#` 后面，不会发送到服务器，也不会被保存。
+- **也能做成视频。** [yorben.me/new-year/zh/video](https://yorben.me/new-year/zh/video/) 把你的祝福变成竖屏 mp4，可以发朋友圈或抖音。用 WebCodecs 在浏览器里生成，约 12 秒，带声音，不上传任何内容。
 - **跨年倒计时。** 适合电视或投影，以自己设备的时间为准，最后十秒用烟花写出来。全屏版会在每个国家进入新年的那一刻写出它的名字，还有给 OBS 用的透明版：[New Year Countdown](https://github.com/Yvsleyen00941/new-year-countdown)。
 - **15 种语言**，自动跟随浏览器语言，也可以用 `?lang=zh` 指定。
 - **不只是新年。** 想写什么都行，比如“生日快乐”。
