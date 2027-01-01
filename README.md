@@ -64,6 +64,11 @@ The text is drawn on a hidden canvas and sampled on a hexagonal grid. Each point
 
 The village comes from [Frostline](https://github.com/Yvsleyen00941/Frostline), a free app that lets it snow on your real Windows or Mac desktop. There is also [snow for websites](https://github.com/Yvsleyen00941/frostline-snow) and [one snowfield for the whole world](https://yorben.me/snowfield/).
 
+## Also free
+
+- [Ember](https://github.com/Yvsleyen00941/Ember) shows which app makes your computer hot, on that app's own window. For Mac and Windows.
+- [Selkie](https://github.com/Yvsleyen00941/Selkie) turns the edges of a MacBook trackpad into sliders for volume and brightness.
+
 ## License
 
 [MIT](LICENSE). Made by [Yorben Vander Sleyen](https://yorben.me).
